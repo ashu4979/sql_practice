@@ -1,0 +1,7 @@
+Write an SQL query to fetch records that are present in one table but not in another table
+
+SELECT EmployeeSalary.*
+FROM EmployeeSalary
+LEFT JOIN
+ManagerSalary USING (EmpId)
+WHERE ManagerSalary.EmpId IS NULL;

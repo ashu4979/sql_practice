@@ -1,0 +1,5 @@
+Write an SQL query to fetch those employees who live in Toronto and work under the manager with ManagerId – 321
+
+SELECT EmpId, City, ManagerId
+FROM EmployeeDetails
+WHERE City='Toronto' AND ManagerId='321';

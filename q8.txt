@@ -1,0 +1,6 @@
+Write an SQL query to fetch all those employees who work on Projects other than P1
+
+SELECT EmpId
+FROM EmployeeSalary
+WHERE NOT Project='P1';
+
